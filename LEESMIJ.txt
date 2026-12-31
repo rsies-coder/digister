@@ -1,0 +1,29 @@
+DIGISTER – versie 4 voor GitHub Pages
+
+Deze versie behoudt de 25 bestaande QR-kaartcodes en geluidsbestanden,
+pincode, QR-camera, QR-foto, maximaal 15 seconden, pauzeren/hervatten
+en stoppen/volgende kaart. Je bestaande gedrukte kaarten blijven bruikbaar.
+
+PUBLICEREN
+Let op: een openbare GitHub Pages-site maakt ook de ingebouwde geluiden
+toegankelijk. Publiceer deze bestanden alleen als je die mag verspreiden.
+De spelpincode is geen toegangsbeveiliging voor de website of de bronbestanden.
+
+1. Pak de ZIP uit op je computer.
+2. Maak op GitHub (https://github.com/new) een repository DigiSter aan.
+   Voor gratis GitHub Pages moet deze openbaar zijn.
+3. Open de repository, kies Add file > Upload files.
+4. Upload de uitgepakte bestanden direct in de hoofdmap, niet de ZIP zelf.
+   index.html moet in de hoofdmap staan. .nojekyll is een leeg hulpbestand.
+5. Kies Commit changes.
+6. Ga naar Settings > Pages.
+7. Selecteer Deploy from a branch, main en / (root). Klik Save.
+8. Wacht tot de publicatie gereed is en kies Visit site.
+   De link heeft doorgaans de vorm https://GEBRUIKERSNAAM.github.io/DigiSter/
+9. Open de HTTPS-link op Android in Chrome, kies een pincode en start.
+   Geef toestemming voor de camera. QR-foto kiezen en kaartcode blijven
+   beschikbaar als de live camera niet werkt.
+10. Optioneel: via het Chrome-menu aan het startscherm toevoegen.
+
+Bij een update: upload en commit de gewijzigde bestanden in dezelfde
+repository. De app probeert steeds de nieuwste online versie te laden.
